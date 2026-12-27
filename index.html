@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+    <title>Happy Birthday My Love✨🎈</title>
+</head>
+<body>
+
+    <!-- Floating hearts and petals -->
+     <canvas id="sky" aria-hidden="true"></canvas>
+     <!-- Opening screen (a tap is also what lets the music start) -->
+      <div id="gate" class="gate">
+        <p class="gate-note">Something small, made only for you</p>
+        <button id="openBtn" class="btn" type="button">Open your gift</button>
+      </div>
+
+      <!-- Your song: -->
+       <audio id="song" src="Audio/Birthdaysng.mp3" loop preload="auto"></audio>
+
+       <button id="musicBtn" class="music-btn hidden" type="button" aria-pressed="false" aria-label="Play or pause the song">
+        <span class="music-icon" aria-hidden="true">🎵</span>
+        <span id="musicLabel">Wish song</span>
+       </button>
+       <main id="site" class="site hidden">
+        <!-- Hero -->
+         <section class="hero" id="top">
+            <p class="hero-date">14 April</p>
+            <h1 class="hero-title">
+                <span class="line">Happy Birthday,</span>
+                <span class="line name">Princess</span>
+            </h1>
+            <p class="hero-sub">To the one who makes every ordinary day feel like a celebration.</p>
+            <div class="countdown" id="countdown" aria-live="polite">
+                <div><b id="cdDays">0</b><span>days</span></div>
+                <div><b id="cdHours">0</b><span>hours</span></div>
+                <div><b id="cdMins">0</b><span>minutes</span></div>
+                <div><b id="cdSecs">0</b><span>seconds</span></div>
+            </div>
+            <p class="countdown-note" id="countdownNote">until your next birthday</p>
+         </section>
+
+         <!-- Letter -->
+          <section class="letter" aria-labelledby="letterTitle">
+            <h2 id="letterTitle">A letter for you</h2>
+            <div class="letter-body">
+                <p class="reveal">My love, today the world celebrates the day it got you, and I get to celebrate that you chose me.</p>
+                <p class="reveal">You have a way of turning quiet moments into my favourite memories. Your laugh is my favourite sound, and your hand in mine is the safest place I know.</p>
+                <p class="reveal">I hope this year brings you everything your heart is wishing for. And I hope I get to be beside you for every bit of it.</p>
+                <p class="reveal signature">Forever yours,<br><em>[Jimmy]</em></p>
+            </div>
+          </section>
+          <!-- Photos -->
+           <section class="gallery" aria-labelledby="galleryTitle">
+            <h2 id="galleryTitle">Her Moments</h2>
+            <div class="polaroids">
+                <figure class="polaroid"><img src="Images/chronicles.jpg" alt="her photo 1" loading="lazy"><figcaption>The day I knew</figcaption></figure>
+                <figure class="polaroid"><img src="Images/smile.jpg" alt="her photo 2" loading="lazy"><figcaption>Your favourite smile</figcaption></figure>
+                <figure class="polaroid"><img src="Images/her.jpg" alt="her photo 3" loading="lazy"><figcaption>Just her</figcaption></figure>
+                <figure class="polaroid"><img src="Images/adventure.jpg" alt="her photo 4" loading="lazy"><figcaption>Little adventure</figcaption></figure>
+                <figure class="polaroid"><img src="Images/home.jpg" alt="her photo 5" loading="lazy"><figcaption>Home is where it all begins</figcaption></figure>
+                <figure class="polaroid"><img src="Images/summary.jpg" alt="her photo 6" loading="lazy"><figcaption>All just for memories</figcaption></figure>
+            </div>
+           </section>
+
+           <!-- Reasons -->
+            <section class="reasons" aria-labelledby="reasonsTitle">
+                <h2 id="reasonsTitle">Why I love you</h2>
+                <p class="reason-card" id="reasonText" aria-live="polite">Tap the heart to read a reason.</p>
+                <button id="reasonBtn" class="heart-btn" type="button" aria-label="Show another reason">
+                    <svg viewBox="0 0 32 29" width="44" height="40" aria-hidden="true"><path d="M23.6 0c-3 0-5.6 1.6-7 4C14 1.6 11.4 0 8.4 0 3.8 0 0 3.8 0 8.4c0 9.6 16 20.6 16 20.6s16-11 16-20.6C32 3.8 28.2 0 23.6 0z" fill="currentColor"/></svg>
+                </button>
+                <p class="reason-count" id="reasonCount"></p>
+            </section>
+
+            <!-- Finale -->
+             <section class="finale" aria-labelledby="finaleTitle">
+                <h2 id="finaleTitle">Close your eyes and make a wish</h2>
+                <button id="wishBtn" class="btn" type="button">Blow out the candle</button>
+                <p class="wish-result" id="wishResult" aria-live="polite"></p>
+             </section>
+
+             <footer class="foot">Made with love, for Her Majesty (H.M Sofie) . 14 April</footer>
+       </main>
+
+       <!-- Photo viewer -->
+        <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true" aria-label="Photo viewer">
+            <button id="lightboxClose" class="lightbox-close" type="button" aria-label="Close photo">x</button>
+            <img id="lightboxImg" alt="">
+            <p id="lightboxCap"></p>
+        </div>
+    <script src="script.js"></script>
+</body>
+</html> 
